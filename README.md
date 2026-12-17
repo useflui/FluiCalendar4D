@@ -18,6 +18,16 @@
 
 ---
 
+## 📸 Demonstração
+
+Veja o **FluiCalendar4D** em ação no projeto de demonstração interativo:
+
+<p align="center">
+  <img src="assets/demo-preview.png" alt="Demonstração Interativa FluiCalendar4D" width="850">
+</p>
+
+---
+
 ## 🌟 Destaques e Recursos
 
 - 📅 **4 Modos de Visualização (`ViewMode`):**
